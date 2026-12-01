@@ -3,7 +3,7 @@
 - Web developer
 - My experiences and cv ->
 - I'm currently working on Claude Ai Start-Up programme
-- 📫 How to reach me ... email: gibbskristian7777@gmail.com
+- 📫 How to reach me ... email: kristiangibbsm@gmail.com
 
 Where code meets creativity. 💻🎨
 Exploring tech, building ideas, and creating with purpose.
